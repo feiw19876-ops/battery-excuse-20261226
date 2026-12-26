@@ -1,1 +1,1 @@
-print("I'm not at 12 percent; I'm saving the other 88 for your bad decisions.")
+print("At 12 percent I am not dying, I am just dramatically conserving myself for the charger you left in another room.")
